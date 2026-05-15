@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# model_name=Qwen/Qwen3-0.6B
+model_name=Qwen/Qwen3-0.6B
 model_name=google/gemma-3-4b-it
 
 output_dir="./eval_results/${model_name}"
