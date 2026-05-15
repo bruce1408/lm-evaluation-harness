@@ -1,0 +1,9 @@
+aggregate_metric_list:
+-   metric: acc
+    weight_by_size: true
+group: mmlu_local_humanities
+group_alias: humanities
+metadata:
+    version: 2
+task:
+- mmlu_local_humanities_tasks

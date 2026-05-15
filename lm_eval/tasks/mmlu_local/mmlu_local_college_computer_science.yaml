@@ -1,0 +1,17 @@
+"dataset_kwargs":
+  "column_names":
+  - "question"
+  - "choice_a"
+  - "choice_b"
+  - "choice_c"
+  - "choice_d"
+  - "answer"
+  "data_files":
+    "dev": "/home/bruce_ultra/data/workspace/Quantization_Optimization/opencompass/data/mmlu/dev/college_computer_science_dev.csv"
+    "test": "/home/bruce_ultra/data/workspace/Quantization_Optimization/opencompass/data/mmlu/test/college_computer_science_test.csv"
+"description": "The following are multiple choice questions (with answers) about college\
+  \ computer science.\n\n"
+"include": "_default_template_yaml"
+"tag": "mmlu_local_stem_tasks"
+"task": "mmlu_local_college_computer_science"
+"task_alias": "college computer science"

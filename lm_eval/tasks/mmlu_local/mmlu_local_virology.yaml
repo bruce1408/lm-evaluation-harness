@@ -1,0 +1,17 @@
+"dataset_kwargs":
+  "column_names":
+  - "question"
+  - "choice_a"
+  - "choice_b"
+  - "choice_c"
+  - "choice_d"
+  - "answer"
+  "data_files":
+    "dev": "/home/bruce_ultra/data/workspace/Quantization_Optimization/opencompass/data/mmlu/dev/virology_dev.csv"
+    "test": "/home/bruce_ultra/data/workspace/Quantization_Optimization/opencompass/data/mmlu/test/virology_test.csv"
+"description": "The following are multiple choice questions (with answers) about virology.\n\
+  \n"
+"include": "_default_template_yaml"
+"tag": "mmlu_local_other_tasks"
+"task": "mmlu_local_virology"
+"task_alias": "virology"

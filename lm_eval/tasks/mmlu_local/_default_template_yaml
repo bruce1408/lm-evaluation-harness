@@ -1,0 +1,13 @@
+dataset_path: csv
+output_type: multiple_choice
+test_split: test
+fewshot_split: dev
+doc_to_text: "{{question.strip()}}\nA. {{choice_a}}\nB. {{choice_b}}\nC. {{choice_c}}\nD. {{choice_d}}\nAnswer:"
+doc_to_choice: ["A", "B", "C", "D"]
+doc_to_target: answer
+metric_list:
+  - metric: acc
+    aggregation: mean
+    higher_is_better: true
+metadata:
+  version: 1.0
