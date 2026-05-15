@@ -17,3 +17,4 @@ LM_EVAL="/home/bruce_ultra/.conda/envs/lightllm/bin/lm_eval"
     --num_fewshot 5 \
     --output_path "$output_dir" \
     --log_samples
+    
